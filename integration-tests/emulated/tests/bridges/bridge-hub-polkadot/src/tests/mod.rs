@@ -19,6 +19,7 @@ mod aliases;
 mod asset_transfers;
 mod bridged_fellowship;
 mod claim_assets;
+mod export_message;
 mod register_bridged_assets;
 mod send_xcm;
 mod snowbridge;
